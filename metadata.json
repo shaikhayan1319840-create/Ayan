@@ -1,0 +1,6 @@
+{
+  "name": "Open World Adventure",
+  "description": "A premium, responsive AAA-inspired landing page for the open-world action game Open World Adventure. Features interactive maps, vehicle showcases, customizable characters, screenshots gallery, and empire-building features.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
